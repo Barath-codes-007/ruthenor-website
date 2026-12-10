@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RUTHENOR — Independent Multi-Sector Technology Company</title>
+  <meta name="description" content="RUTHENOR is an independent multi-sector technology company operating across Artificial Intelligence, Advanced Computing, Cybersecurity, Software Engineering, Scientific Research, and Technology Innovation." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050507'/%3E%3Ctext x='7' y='24' font-family='system-ui,sans-serif' font-weight='900' font-size='22' fill='%23ff2a3b'%3ER%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="loading">
+  <!-- Glitch Preloader with Odometer Digits & 5-Slice Veil Exit -->
+  <div id="preloader" class="glitch-loader" aria-hidden="true">
+    <div class="glitch-loader__veil"></div>
+    <div class="glitch-loader__count" id="loaderCount">
+      <div class="glitch-loader__digit"><div class="glitch-loader__strip" id="stripH"><span>0</span><span>1</span></div></div>
+      <div class="glitch-loader__digit"><div class="glitch-loader__strip" id="stripT"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></div></div>
+      <div class="glitch-loader__digit"><div class="glitch-loader__strip" id="stripO"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></div></div>
+      <span class="glitch-loader__pct">%</span>
+    </div>
+    <div class="glitch-loader__center">
+      <p class="glitch-loader__statement" id="loaderStatement">
+        <span class="glitch-loader__word">ENGINEERING</span>
+        <span class="glitch-loader__word">THE</span>
+        <span class="glitch-loader__word red">NEXT</span>
+        <span class="glitch-loader__word">TECHNOLOGY</span>
+        <span class="glitch-loader__word red">FRONTIER</span>
+      </p>
+      <p class="glitch-loader__frag glitch-loader__frag--0">ENGINEERING THE NEXT TECHNOLOGY FRONTIER</p>
+      <p class="glitch-loader__frag glitch-loader__frag--1">ENGINEERING THE NEXT TECHNOLOGY FRONTIER</p>
+      <p class="glitch-loader__frag glitch-loader__frag--2">ENGINEERING THE NEXT TECHNOLOGY FRONTIER</p>
+      <p class="glitch-loader__frag glitch-loader__frag--3">ENGINEERING THE NEXT TECHNOLOGY FRONTIER</p>
+      <p class="glitch-loader__frag glitch-loader__frag--4">ENGINEERING THE NEXT TECHNOLOGY FRONTIER</p>
+    </div>
+    <div class="glitch-loader__bar" id="loaderBar"></div>
+  </div>
+
+  <!-- Background Atmosphere & Bokeh Canvas -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="ambient">
+      <div class="orb o1"></div>
+      <div class="orb o2"></div>
+      <div class="orb o3"></div>
+    </div>
+    <div class="light-drift"></div>
+    <canvas id="bokeh"></canvas>
+  </div>
+
+  <!-- Velocity-Responsive Cursor Spark Canvas -->
+  <canvas id="spark-cursor" class="spark-cursor" aria-hidden="true"></canvas>
+
+  <!-- Fixed Glass Pill Navigation -->
+  <nav id="nav" aria-label="Primary Navigation">
+    <div class="nav-in glass">
+      <a href="#hero" class="logo" aria-label="RUTHENOR Home">
+        <span class="a">R</span><span class="b">UTHENOR</span>
+      </a>
+      <div class="links" id="navLinks">
+        <a href="#projects">Sectors<i></i></a>
+        <a href="#about">About<i></i></a>
+        <a href="#services">Capabilities<i></i></a>
+        <a href="#skills">Domains<i></i></a>
+        <a href="#contact">Contact<i></i></a>
+      </div>
+      <div class="nav-actions">
+        <a href="#contact" class="talk glass-red">Connect</a>
+        <button type="button" class="nav-menu-btn glass-chip" id="navMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-drawer glass" id="navDrawer" aria-hidden="true">
+      <a href="#projects">Sectors</a>
+      <a href="#about">About</a>
+      <a href="#services">Capabilities</a>
+      <a href="#skills">Domains</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="talk-drawer glass-red">Connect</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Section 1: Hero with 3D Tilting Banner & 5 Draggable Z-Layered SVG Shards -->
+    <section id="hero">
+      <div class="banner-wrap">
+        <div class="banner" id="heroBanner">
+          <!-- Layer 0 (z = 24px): Left Content Glass Pane + Rim -->
+          <svg class="shard" data-depth="24" viewBox="0 0 1339 592" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="shard0-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0b0709" stop-opacity="0.96"/>
+                <stop offset="55%" stop-color="#14080c" stop-opacity="0.92"/>
+                <stop offset="100%" stop-color="#2a080f" stop-opacity="0.88"/>
+              </linearGradient>
+              <linearGradient id="shard-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="rgba(255,255,255,0.28)"/>
+                <stop offset="50%" stop-color="rgba(255,42,59,0.5)"/>
+                <stop offset="100%" stop-color="rgba(255,255,255,0.16)"/>
+              </linearGradient>
+            </defs>
+            <path class="hit" d="M24 22 Q24 10 38 10 L318 10 Q332 10 342 22 L546 290 Q556 304 544 318 L408 558 Q398 574 380 574 L38 574 Q24 574 24 560 Z" fill="url(#shard0-bg)" stroke="url(#shard-rim)" stroke-width="1.35"/>
+            <line x1="170" y1="10" x2="430" y2="340" stroke="rgba(255,42,59,0.22)" stroke-width="1"/>
+          </svg>
+
+          <!-- Layer 1 (z = 18px): Center-Top Diagonal Crimson Glass Shard -->
+          <svg class="shard" data-depth="18" viewBox="0 0 1339 592" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="shard1-glow" cx="65%" cy="55%" r="65%">
+                <stop offset="0%" stop-color="#ff2a3b" stop-opacity="0.45"/>
+                <stop offset="60%" stop-color="#5c0912" stop-opacity="0.65"/>
+                <stop offset="100%" stop-color="#080507" stop-opacity="0.95"/>
+              </radialGradient>
+            </defs>
+            <path class="hit" d="M372 10 L692 10 Q706 10 714 22 L836 254 Q842 266 830 276 L600 304 Q586 306 576 294 L366 24 Q358 10 372 10 Z" fill="url(#shard1-glow)" stroke="rgba(255,140,150,0.34)" stroke-width="1.25"/>
+            <circle cx="660" cy="210" r="145" stroke="rgba(255,42,59,0.22)" stroke-width="1"/>
+          </svg>
+
+          <!-- Layer 2 (z = 12px): Upper Portrait Shard (Founder Head/Eyes Framed) -->
+          <svg class="shard" data-depth="12" viewBox="0 0 1339 592" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="clip-shard-2">
+                <path d="M744 10 L1032 10 Q1048 10 1040 26 L906 254 Q898 268 882 258 L738 24 Q730 10 744 10 Z"/>
+              </clipPath>
+              <radialGradient id="shard2-glow" cx="55%" cy="45%" r="60%">
+                <stop offset="0%" stop-color="#ff2a3b" stop-opacity="0.62"/>
+                <stop offset="100%" stop-color="#120508" stop-opacity="0.95"/>
+              </radialGradient>
+            </defs>
+            <g clip-path="url(#clip-shard-2)">
+              <rect x="720" y="0" width="340" height="290" fill="url(#shard2-glow)"/>
+              <image href="public/images/barath-founder.png" x="648" y="4" width="495" height="618" preserveAspectRatio="xMidYMin slice"/>
+            </g>
+            <path class="hit" d="M744 10 L1032 10 Q1048 10 1040 26 L906 254 Q898 268 882 258 L738 24 Q730 10 744 10 Z" fill="transparent" stroke="rgba(255,110,125,0.48)" stroke-width="1.35"/>
+          </svg>
+
+          <!-- Layer 3 (z = 6px): Lower Torso Portrait Shard -->
+          <svg class="shard" data-depth="6" viewBox="0 0 1339 592" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="clip-shard-3">
+                <path d="M582 346 L872 298 Q888 296 898 310 L1038 560 Q1044 574 1028 574 L444 574 Q428 574 436 558 L566 358 Q572 348 582 346 Z"/>
+              </clipPath>
+              <radialGradient id="shard3-glow" cx="62%" cy="48%" r="55%">
+                <stop offset="0%" stop-color="#ff2a3b" stop-opacity="0.58"/>
+                <stop offset="55%" stop-color="#7a0a14" stop-opacity="0.65"/>
+                <stop offset="100%" stop-color="#070507" stop-opacity="0.96"/>
+              </radialGradient>
+              <linearGradient id="shard3-fade-bottom" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#050507" stop-opacity="0"/>
+                <stop offset="56%" stop-color="#050507" stop-opacity="0.12"/>
+                <stop offset="76%" stop-color="#050507" stop-opacity="0.96"/>
+                <stop offset="100%" stop-color="#050507" stop-opacity="1"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="url(#clip-shard-3)">
+              <rect x="420" y="290" width="640" height="300" fill="url(#shard3-glow)"/>
+              <image href="public/images/barath-founder.png" x="648" y="4" width="495" height="618" preserveAspectRatio="xMidYMin slice"/>
+              <rect x="420" y="290" width="640" height="300" fill="url(#shard3-fade-bottom)"/>
+            </g>
+            <path class="hit" d="M582 346 L872 298 Q888 296 898 310 L1038 560 Q1044 574 1028 574 L444 574 Q428 574 436 558 L566 358 Q572 348 582 346 Z" fill="transparent" stroke="rgba(255,255,255,0.22)" stroke-width="1.25"/>
+          </svg>
+
+          <!-- Layer 4 (z = 0px): Far-Right Diagonal Portrait & Laser Rim Shard -->
+          <svg class="shard" data-depth="0" viewBox="0 0 1339 592" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="clip-shard-4">
+                <path d="M1080 10 L1302 10 Q1316 10 1316 24 L1316 560 Q1316 574 1300 574 L1082 574 Q1068 574 1060 560 L928 302 Q922 290 930 276 L1066 24 Q1072 10 1080 10 Z"/>
+              </clipPath>
+              <radialGradient id="shard4-glow" cx="25%" cy="55%" r="70%">
+                <stop offset="0%" stop-color="#ff2a3b" stop-opacity="0.7"/>
+                <stop offset="52%" stop-color="#6b0912" stop-opacity="0.5"/>
+                <stop offset="100%" stop-color="#050507" stop-opacity="0.96"/>
+              </radialGradient>
+            </defs>
+            <g clip-path="url(#clip-shard-4)">
+              <rect x="910" y="0" width="420" height="592" fill="url(#shard4-glow)"/>
+              <circle cx="1090" cy="296" r="195" stroke="rgba(255,42,59,0.25)" stroke-width="1"/>
+              <line x1="920" y1="296" x2="1320" y2="296" stroke="rgba(255,42,59,0.2)" stroke-width="1"/>
+              <image href="public/images/barath-founder.png" x="648" y="4" width="495" height="618" preserveAspectRatio="xMidYMin slice"/>
+              <rect x="910" y="468" width="420" height="124" fill="rgba(5,5,7,0.96)"/>
+            </g>
+            <line x1="938" y1="278" x2="1096" y2="20" stroke="#ff2a3b" stroke-width="2.2" stroke-opacity="0.85"/>
+            <path class="hit" d="M1080 10 L1302 10 Q1316 10 1316 24 L1316 560 Q1316 574 1300 574 L1082 574 Q1068 574 1060 560 L928 302 Q922 290 930 276 L1066 24 Q1072 10 1080 10 Z" fill="transparent" stroke="rgba(255,95,110,0.42)" stroke-width="1.35"/>
+          </svg>
+
+          <!-- Hero Copy Overlay -->
+          <div class="hero-copy">
+            <div class="hero-copy-in">
+              <span class="kicker" data-reveal style="--d:.04s">Independent Multi-Sector Technology Company</span>
+              <h1 class="h1" data-reveal style="--d:.12s">RUTHENOR</h1>
+              <div class="role" data-reveal style="--d:.24s">
+                <span>Artificial Intelligence</span><b>/</b><span>Advanced Computing</span>
+              </div>
+              <p class="tag" data-reveal style="--d:.32s">
+                Engineering resilient intelligence, cryptographic security, and foundational scientific systems across critical technology frontiers.
+              </p>
+              <div class="ctas" data-reveal style="--d:.40s">
+                <a href="#projects" class="glow-btn">
+                  <span class="gb-txt">Explore Sectors</span>
+                  <span class="gb-ar" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12h14M13 6l6 6-6 6"/>
+                    </svg>
+                  </span>
+                </a>
+                <a href="#contact" class="btn-ghost glass hov">Get In Touch</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#stats" class="scroll-hint" aria-label="Scroll to overview">
+        <span></span>
+        Scroll
+      </a>
+    </section>
+
+    <!-- Section 2: At a Glance -->
+    <section id="stats" class="sec">
+      <p class="stats-title" data-reveal>At a glance</p>
+      <div class="stats glass" data-reveal style="--d:.1s">
+        <div class="stat-panel">
+          <div class="stat-light"></div>
+          <div class="stat-fig"><span data-count="6">0</span></div>
+          <div class="stat-line"></div>
+          <div class="stat-label">Core Focus Sectors</div>
+        </div>
+        <div class="stat-panel">
+          <div class="stat-light"></div>
+          <div class="stat-fig"><span data-count="6">0</span></div>
+          <div class="stat-line"></div>
+          <div class="stat-label">Engineering Pillars</div>
+        </div>
+        <div class="stat-panel">
+          <div class="stat-light"></div>
+          <div class="stat-fig"><span data-count="14">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-line"></div>
+          <div class="stat-label">Core Technologies</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Scroll-Driven 3D Helical Tunnel -> 3x3 Showcase (#projects) -->
+    <section id="projects" aria-label="RUTHENOR Focus Sectors">
+      <div class="p-sticky">
+        <div class="p-head">
+          <span class="eyebrow" data-reveal>Focus Areas</span>
+          <h2 class="h2" data-reveal style="--d:.08s">SECTORS.</h2>
+          <div class="bar" data-reveal style="--d:.16s"></div>
+          <a href="#contact" class="drive-btn glass hov" id="driveLink" data-reveal style="--d:.24s">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff2a3b" stroke-width="2.4" aria-hidden="true">
+              <path d="M4 20V12M12 20V4M20 20V9" stroke-linecap="round"/>
+            </svg>
+            <span>Request Technical Briefing</span>
+            <span class="arr" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="p-scene" id="pScene">
+          <div class="p-world" id="pWorld"></div>
+        </div>
+
+        <div class="p-progress" aria-hidden="true">
+          <i id="pProg"></i>
+        </div>
+      </div>
+      <div class="p-tip glass" id="pTip" aria-hidden="true">
+        <span class="c" id="pTipCat"></span>
+        <span class="t" id="pTipTitle"></span>
+        <span class="s" id="pTipSub"></span>
+      </div>
+    </section>
+
+    <!-- Section 4: About & Interactive Hanging Portrait -->
+    <section id="about" class="sec">
+      <div class="about-grid">
+        <div>
+          <span class="eyebrow" data-reveal>Independent Technology Lab</span>
+          <h2 class="about-h" data-reveal style="--d:.08s">ABOUT<br /><span>RUTHENOR</span>.</h2>
+          <div class="bar" data-reveal style="--d:.12s"></div>
+
+          <div class="panel glass glass-panel hov" data-reveal style="--d:.16s">
+            <p>
+              RUTHENOR is an independent multi-sector technology company advancing artificial intelligence, advanced computing, cybersecurity, software engineering, scientific research, and technology innovation. Founded by Barath Raj, we build dependable systems from first principles—uniting rigorous computational research with production-grade architecture.
+            </p>
+            <div>
+              <h3 class="kit-h">Core Focus Domains &amp; Proficiencies</h3>
+              <div class="pills">
+                <span class="pill glass-chip" data-reveal style="--d:.30s">Artificial Intelligence</span>
+                <span class="pill glass-chip" data-reveal style="--d:.36s">Advanced Computing</span>
+                <span class="pill glass-chip" data-reveal style="--d:.42s">Cybersecurity</span>
+                <span class="pill glass-chip" data-reveal style="--d:.48s">Software Engineering</span>
+                <span class="pill glass-chip" data-reveal style="--d:.54s">Scientific Research</span>
+                <span class="pill glass-chip" data-reveal style="--d:.60s">Technology Innovation</span>
+                <span class="pill glass-chip" data-reveal style="--d:.66s">Distributed Systems</span>
+                <span class="pill glass-chip" data-reveal style="--d:.72s">Applied Cryptography</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div data-reveal style="--d:.2s">
+          <div class="hang-rig">
+            <div class="hang-nail" aria-hidden="true"></div>
+            <div class="hang-swing" id="hangSwing" role="region" aria-label="Interactive hanging founder portrait">
+              <svg class="hang-strings" id="hangStrings" preserveAspectRatio="none" viewBox="0 0 384 166" aria-hidden="true">
+                <line id="strL" x1="192" y1="0" x2="46.08" y2="164"></line>
+                <line id="strR" x1="192" y1="0" x2="337.92" y2="164"></line>
+              </svg>
+              <div class="hang-frame">
+                <span class="hang-ring hang-ring-l" aria-hidden="true"></span>
+                <span class="hang-ring hang-ring-r" aria-hidden="true"></span>
+                <div class="photo">
+                  <img src="public/images/barath-founder.png" alt="Barath Raj — Founder of RUTHENOR" width="1122" height="1402" />
+                  <div class="fade"></div>
+                  <div class="hang-glare" id="hangGlare"></div>
+                  <div class="cap">
+                    <b>BARATH RAJ</b>
+                    <span>Founder · RUTHENOR</span>
+                  </div>
+                </div>
+                <div class="hang-shadow" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+          <p class="hint">Drag or swipe the frame</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Capabilities (#services) -->
+    <section id="services" class="sec">
+      <div class="red-halo" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow" data-reveal>What We Build</span>
+          <h2 class="h2 services-h2" data-reveal>CAPABILITIES.</h2>
+          <div class="bar" data-reveal style="--d:.08s"></div>
+        </div>
+
+        <ul class="svc-list grid-blur">
+          <li>
+            <a href="#contact" class="svc glass glass-card" data-reveal style="--d:.04s">
+              <span class="card-spotlight"></span>
+              <span class="num glass-chip">01</span>
+              <div class="svc-body">
+                <div>
+                  <h3>Artificial Intelligence Systems</h3>
+                  <span class="badge glass-chip-red">Core</span>
+                  <p class="svc-d">Custom model architectures, inference pipelines, and domain-adapted intelligent agents engineered for reliability and clarity.</p>
+                </div>
+                <div class="price-w">
+                  <span class="price-l">Engagement</span>
+                  <span class="price glass-chip">Custom scope</span>
+                </div>
+              </div>
+              <span class="arrow glass-chip" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="svc glass glass-card" data-reveal style="--d:.08s">
+              <span class="card-spotlight"></span>
+              <span class="num glass-chip">02</span>
+              <div class="svc-body">
+                <div>
+                  <h3>Advanced Computing Architectures</h3>
+                  <p class="svc-d">High-throughput parallel workloads, heterogeneous compute orchestration, and deterministic low-latency execution pipelines.</p>
+                </div>
+                <div class="price-w">
+                  <span class="price-l">Engagement</span>
+                  <span class="price glass-chip">Custom scope</span>
+                </div>
+              </div>
+              <span class="arrow glass-chip" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="svc glass glass-card" data-reveal style="--d:.12s">
+              <span class="card-spotlight"></span>
+              <span class="num glass-chip">03</span>
+              <div class="svc-body">
+                <div>
+                  <h3>Cybersecurity &amp; Threat Defense</h3>
+                  <p class="svc-d">Threat modeling, zero-trust boundaries, cryptographic integrity controls, and continuous infrastructure hardening.</p>
+                </div>
+                <div class="price-w">
+                  <span class="price-l">Engagement</span>
+                  <span class="price glass-chip">Custom scope</span>
+                </div>
+              </div>
+              <span class="arrow glass-chip" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="svc glass glass-card" data-reveal style="--d:.16s">
+              <span class="card-spotlight"></span>
+              <span class="num glass-chip">04</span>
+              <div class="svc-body">
+                <div>
+                  <h3>Full-Cycle Software Engineering</h3>
+                  <p class="svc-d">Modular, maintainable production platforms, resilient APIs, and distributed backends built for long-term evolution.</p>
+                </div>
+                <div class="price-w">
+                  <span class="price-l">Engagement</span>
+                  <span class="price glass-chip">Custom scope</span>
+                </div>
+              </div>
+              <span class="arrow glass-chip" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="svc glass glass-card" data-reveal style="--d:.20s">
+              <span class="card-spotlight"></span>
+              <span class="num glass-chip">05</span>
+              <div class="svc-body">
+                <div>
+                  <h3>Scientific Research &amp; Simulation</h3>
+                  <p class="svc-d">Computational modeling, numerical simulation workflows, and reproducible research tooling for complex problem domains.</p>
+                </div>
+                <div class="price-w">
+                  <span class="price-l">Engagement</span>
+                  <span class="price glass-chip">Custom scope</span>
+                </div>
+              </div>
+              <span class="arrow glass-chip" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="svc glass glass-card" data-reveal style="--d:.24s">
+              <span class="card-spotlight"></span>
+              <span class="num glass-chip">06</span>
+              <div class="svc-body">
+                <div>
+                  <h3>Technology Innovation &amp; R&amp;D</h3>
+                  <p class="svc-d">Exploratory prototyping, feasibility validation, and cross-disciplinary architecture from concept to functional system.</p>
+                </div>
+                <div class="price-w">
+                  <span class="price-l">Engagement</span>
+                  <span class="price glass-chip">Custom scope</span>
+                </div>
+              </div>
+              <span class="arrow glass-chip" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+
+        <p class="note" data-reveal>*Engagement scope, system architecture, and research timelines are tailored to technical objectives. Reach out to initiate a conversation.</p>
+      </div>
+    </section>
+
+    <!-- Section 6: Core Domains & Dual Marquee Stack (#skills) -->
+    <section id="skills" class="sec">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow" data-reveal>Disciplines &amp; Stack</span>
+          <h2 class="h2" data-reveal>CORE DOMAINS.</h2>
+          <div class="bar" data-reveal style="--d:.08s"></div>
+        </div>
+
+        <div class="skill-grid grid-blur">
+          <div class="skill glass glass-card" data-reveal style="--d:.04s">
+            <span class="card-spotlight"></span>
+            <div>
+              <h3>Artificial Intelligence</h3>
+              <small>Neural &amp; Agentic Systems</small>
+            </div>
+            <span class="lvl glass-chip">Primary</span>
+            <span class="meter" style="--w:92%"><i></i></span>
+          </div>
+          <div class="skill glass glass-card" data-reveal style="--d:.08s">
+            <span class="card-spotlight"></span>
+            <div>
+              <h3>Advanced Computing</h3>
+              <small>Parallel &amp; Distributed Compute</small>
+            </div>
+            <span class="lvl glass-chip">Primary</span>
+            <span class="meter" style="--w:90%"><i></i></span>
+          </div>
+          <div class="skill glass glass-card" data-reveal style="--d:.12s">
+            <span class="card-spotlight"></span>
+            <div>
+              <h3>Cybersecurity</h3>
+              <small>Zero-Trust &amp; Hardening</small>
+            </div>
+            <span class="lvl glass-chip">Primary</span>
+            <span class="meter" style="--w:90%"><i></i></span>
+          </div>
+          <div class="skill glass glass-card" data-reveal style="--d:.16s">
+            <span class="card-spotlight"></span>
+            <div>
+              <h3>Software Engineering</h3>
+              <small>Resilient Platforms &amp; APIs</small>
+            </div>
+            <span class="lvl glass-chip">Primary</span>
+            <span class="meter" style="--w:94%"><i></i></span>
+          </div>
+          <div class="skill glass glass-card" data-reveal style="--d:.20s">
+            <span class="card-spotlight"></span>
+            <div>
+              <h3>Scientific Research</h3>
+              <small>Modeling &amp; Simulation</small>
+            </div>
+            <span class="lvl glass-chip">Active R&amp;D</span>
+            <span class="meter" style="--w:84%"><i></i></span>
+          </div>
+          <div class="skill glass glass-card" data-reveal style="--d:.24s">
+            <span class="card-spotlight"></span>
+            <div>
+              <h3>Technology Innovation</h3>
+              <small>Frontier Prototyping</small>
+            </div>
+            <span class="lvl glass-chip">Active R&amp;D</span>
+            <span class="meter" style="--w:88%"><i></i></span>
+          </div>
+          <div class="skill glass glass-card" data-reveal style="--d:.28s">
+            <span class="card-spotlight"></span>
+            <div>
+              <h3>Systems Architecture</h3>
+              <small>Fault-Tolerant Infrastructure</small>
+            </div>
+            <span class="lvl glass-chip">Primary</span>
+            <span class="meter" style="--w:89%"><i></i></span>
+          </div>
+          <div class="skill glass glass-card" data-reveal style="--d:.32s">
+            <span class="card-spotlight"></span>
+            <div>
+              <h3>Applied Cryptography</h3>
+              <small>Protocol &amp; Data Integrity</small>
+            </div>
+            <span class="lvl glass-chip">Active R&amp;D</span>
+            <span class="meter" style="--w:82%"><i></i></span>
+          </div>
+        </div>
+
+        <div class="arsenal">
+          <span class="eyebrow" data-reveal>Engineering Stack</span>
+          <h3 data-reveal style="--d:.06s">OUR TOOLKIT.</h3>
+          <div class="marquee" data-reveal style="--d:.1s">
+            <div id="marquee-row-1" class="marquee-track"></div>
+          </div>
+          <div class="marquee rev" data-reveal style="--d:.16s">
+            <div id="marquee-row-2" class="marquee-track"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Contact & Venom Submit Button (#contact) -->
+    <section id="contact" class="sec">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow" data-reveal>Get In Touch</span>
+          <h2 class="h2" data-reveal>CONTACT.</h2>
+          <div class="bar" data-reveal style="--d:.08s"></div>
+        </div>
+
+        <div class="contact-w">
+          <div class="red-halo" aria-hidden="true"></div>
+
+          <a href="mailto:barathcodes007@gmail.com" class="wa wa-email glass" data-reveal style="--d:.03s">
+            <span class="wa-ic wa-ic-red" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="3"/>
+                <path d="M22 7L12 13L2 7"/>
+              </svg>
+            </span>
+            <div>
+              <span class="l">Email RUTHENOR</span>
+              <span class="n">barathcodes007@gmail.com</span>
+            </div>
+            <span class="cta">Send email →</span>
+          </a>
+
+          <a href="tel:+918825838015" class="wa glass" data-reveal style="--d:.06s">
+            <span class="wa-ic" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </span>
+            <div>
+              <span class="l">Call Direct</span>
+              <span class="n">+91 88258 38015</span>
+            </div>
+            <span class="cta">Call now →</span>
+          </a>
+
+          <a href="https://wa.me/918825838015?text=Hello%20RUTHENOR%2C%20I%20would%20like%20to%20discuss%20a%20technology%20or%20research%20collaboration." target="_blank" rel="noopener noreferrer" id="waLink" class="wa glass" data-reveal style="--d:.09s">
+            <span class="wa-ic" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+            </span>
+            <div>
+              <span class="l">WhatsApp</span>
+              <span class="n">+91 88258 38015</span>
+            </div>
+            <span class="cta">Chat now →</span>
+          </a>
+
+          <div class="form-card glass glass-panel hov" data-reveal style="--d:.12s">
+            <form id="contactForm" novalidate>
+              <div class="row2">
+                <div class="field">
+                  <label for="fName">Your Name</label>
+                  <input id="fName" class="glass-input" required placeholder="Your Name" type="text" />
+                </div>
+                <div class="field">
+                  <label for="fEmail">Your Email</label>
+                  <input id="fEmail" class="glass-input" required placeholder="you@organization.com" type="email" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="fMsg">Project &amp; Technical Scope</label>
+                <textarea id="fMsg" class="glass-input" required rows="6" placeholder="Tell us about your objectives across AI, computing, cybersecurity, software engineering, or research..."></textarea>
+              </div>
+              <button type="submit" class="venom" id="venomBtn" data-venom="Send Message" style="width:220px;height:60px;align-self:center;margin-top:.5rem;">
+                <span class="venom-label">Send Message</span>
+                <canvas id="venomCanvas" width="340" height="180" aria-hidden="true"></canvas>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div>
+        <a href="#hero" class="logo">
+          <span class="a">R</span><span class="b">UTHENOR</span>
+        </a>
+        <small>© <span id="yr">2026</span> RUTHENOR. Independent Multi-Sector Technology Company.</small>
+      </div>
+      <div class="foot-links">
+        <a href="#hero">Top</a>
+        <a href="#about">About</a>
+        <a href="#projects">Sectors</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast glass" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
