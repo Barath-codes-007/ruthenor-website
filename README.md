@@ -2,7 +2,8 @@
 
 Official website for **RUTHENOR** — an independent multi-sector technology company founded by **Barath Raj**, operating across Artificial Intelligence, Advanced Computing, Cybersecurity, Software Engineering, Scientific Research, and Technology Innovation.
 
-**Repository:** [https://github.com/Barath-codes-007/ruthenor-website](https://github.com/Barath-codes-007/ruthenor-website)
+**Repository:** [https://github.com/Barath-codes-007/ruthenor-website](https://github.com/Barath-codes-007/ruthenor-website)  
+**Live Website (LIVE):** [https://barath-codes-007.github.io/ruthenor-website/](https://barath-codes-007.github.io/ruthenor-website/)
 
 ---
 
@@ -31,7 +32,7 @@ Built as a dependency-free, pure static web application with no build pipeline r
 - **Scripting:** Modular ES2022+ JavaScript (`js/main.js`, `js/preloader.js`, `js/ambient.js`, `js/hero-shards.js`, `js/tunnel.js`, `js/pendulum.js`, `js/liquid-button.js`)
 - **Graphics & Motion:** HTML5 Canvas 2D API, inline SVG `<clipPath>` / `<linearGradient>` / `<radialGradient>`, `IntersectionObserver`, and `requestAnimationFrame`
 - **Typography:** [Geist](https://fonts.google.com/specimen/Geist) via Google Fonts with `ui-sans-serif, system-ui, sans-serif` fallback
-- **Hosting:** Static hosting ready (includes `.nojekyll` for GitHub Pages)
+- **Hosting:** Deployed on GitHub Pages via `.github/workflows/deploy.yml` (includes `.nojekyll`)
 
 ---
 
@@ -39,6 +40,9 @@ Built as a dependency-free, pure static web application with no build pipeline r
 
 ```text
 RUTHENOR/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml          # GitHub Pages static deployment workflow
 ├── index.html                  # Main single-page application markup
 ├── css/
 │   └── styles.css              # Design tokens, glassmorphism, layout & animations
@@ -96,4 +100,5 @@ Because the site uses native ES modules (`<script type="module" src="js/main.js"
 ## Deployment
 
 - **GitHub Repository:** [https://github.com/Barath-codes-007/ruthenor-website](https://github.com/Barath-codes-007/ruthenor-website)
-- **Live Demo:** Not yet configured/verified. The repository includes `.nojekyll` at the root so static hosting (such as GitHub Pages from the `main` branch root `/`) can be enabled without a build step.
+- **Live Website (LIVE):** [https://barath-codes-007.github.io/ruthenor-website/](https://barath-codes-007.github.io/ruthenor-website/)
+- **Deployment Workflow:** Automatically deployed from the `main` branch root via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) using GitHub Pages Actions (`.nojekyll` bypasses Jekyll processing).
