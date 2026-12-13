@@ -1,0 +1,28 @@
+Proprietary License — All Rights Reserved
+
+Copyright (c) 2026 Barath. All rights reserved.
+
+This repository contains original source code (including `index.html`,
+`css/styles.css`, and `js/*.js`), documentation, and design authored for
+RUTHENOR by Barath, which are the proprietary property of Barath.
+
+No permission is granted to copy, modify, publish, distribute, sublicense,
+create derivative works from, or commercially use or exploit the copyright
+holder's original source code, documentation, or protected original assets,
+in whole or in part, without prior explicit written permission from Barath,
+except where applicable law provides otherwise.
+
+Viewing or cloning this repository on GitHub does not grant any licence or
+rights to the protected original material.
+
+Exclusions and Third-Party Assets:
+- Third-party libraries, fonts (including Geist under SIL Open Font License
+  1.1), and icon paths (including Feather / Lucide icons under MIT / ISC)
+  remain the property of their respective authors and are governed by their
+  own licences. See `THIRD_PARTY_NOTICES.md` for full notices and licence
+  texts.
+- Visual assets in `public/images/sectors/` (`sector-01-ai.jpg` through
+  `sector-09-edge-cloud.jpg`) and `public/images/barath-founder.png` are
+  governed by their actual origin and applicable usage rights; no exclusive
+  copyright ownership is claimed over them where provenance or independent
+  copyrightability is unverified.

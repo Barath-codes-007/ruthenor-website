@@ -102,3 +102,13 @@ Because the site uses native ES modules (`<script type="module" src="js/main.js"
 - **GitHub Repository:** [https://github.com/Barath-codes-007/ruthenor-website](https://github.com/Barath-codes-007/ruthenor-website)
 - **Live Website (LIVE):** [https://barath-codes-007.github.io/ruthenor-website/](https://barath-codes-007.github.io/ruthenor-website/)
 - **Deployment Workflow:** Automatically deployed from the `main` branch root via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) using GitHub Pages Actions (`.nojekyll` bypasses Jekyll processing).
+
+---
+
+### Licence
+
+This project's original source code (`index.html`, `css/styles.css`, and `js/*.js`) is proprietary software owned by **Barath**. All rights reserved.
+
+Viewing this repository does not grant permission to copy, modify, redistribute, sublicense, or commercially use its original source code or protected original assets without prior written permission from the copyright holder. See [LICENSE](./LICENSE).
+
+Third-party components (including Geist fonts and Feather/Lucide icon paths) and external/sector visual assets remain subject to their respective licences and applicable usage rights; see [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
